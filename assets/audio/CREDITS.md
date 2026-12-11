@@ -1,8 +1,7 @@
 # Audio credits
 
-All recordings below were converted to MP3 and loudness-normalized for this game.
-Synthesized fallback sounds (in `src/audio/audioManager.js`) cover the first play of
-each sound while its file decodes, and four slots with no suitable CC0 recording found:
+All recordings below were converted to MP3 and loudness-normalized for this game and are
+preloaded on first use. Four slots remain synthesized in code (no suitable CC0 recording found):
 `giggle`, `yawn`, `zzz`, `chirp`.
 
 ## Kenney — CC0 1.0 (public domain, https://creativecommons.org/publicdomain/zero/1.0/)
