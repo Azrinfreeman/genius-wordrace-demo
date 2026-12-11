@@ -1,0 +1,146 @@
+{
+  "click": {
+    "file": "click.mp3",
+    "gain": 0.9
+  },
+  "pop": {
+    "file": "pop.mp3",
+    "gain": 1.0
+  },
+  "pickup": {
+    "file": "pickup.mp3",
+    "gain": 0.9
+  },
+  "snap": {
+    "file": "snap.mp3",
+    "gain": 0.9
+  },
+  "tick": {
+    "file": "tick.mp3",
+    "gain": 0.8
+  },
+  "flap": {
+    "file": "flap.mp3",
+    "gain": 0.8
+  },
+  "whoosh": {
+    "file": "whoosh.mp3",
+    "gain": 0.85
+  },
+  "land": {
+    "file": "land.mp3",
+    "gain": 0.9
+  },
+  "hop": {
+    "file": "hop.mp3",
+    "gain": 0.8
+  },
+  "steptick": {
+    "file": "steptick.mp3",
+    "gain": 0.7
+  },
+  "rev": {
+    "file": "rev.mp3",
+    "gain": 0.9
+  },
+  "correct": {
+    "file": "correct.mp3",
+    "gain": 0.95
+  },
+  "retry": {
+    "file": "retry.mp3",
+    "gain": 0.85
+  },
+  "reveal": {
+    "file": "reveal.mp3",
+    "gain": 0.9
+  },
+  "star": {
+    "file": "star.mp3",
+    "gain": 0.9
+  },
+  "bonus": {
+    "file": "bonus.mp3",
+    "gain": 0.95
+  },
+  "streak": {
+    "file": "streak.mp3",
+    "gain": 0.95
+  },
+  "brand": {
+    "file": "brand.mp3",
+    "gain": 0.9
+  },
+  "win": {
+    "file": "win.mp3",
+    "gain": 1.0
+  },
+  "fanfare": {
+    "file": "fanfare.mp3",
+    "gain": 0.95
+  },
+  "cheer": {
+    "file": "cheer.mp3",
+    "gain": 0.9
+  },
+  "confetti": {
+    "file": "confetti.mp3",
+    "gain": 0.8
+  },
+  "honk": {
+    "file": "honk.mp3",
+    "gain": 1.0
+  },
+  "bubblepop": {
+    "file": "bubblepop.mp3",
+    "gain": 0.85
+  },
+  "dizzy": {
+    "file": "dizzy.mp3",
+    "gain": 0.85
+  },
+  "letter": {
+    "file": "letter.mp3",
+    "gain": 0.85
+  },
+  "pageflip": {
+    "file": "pageflip.mp3",
+    "gain": 0.9
+  },
+  "wish": {
+    "file": "wish.mp3",
+    "gain": 0.85
+  },
+  "beep": {
+    "file": "beep.mp3",
+    "gain": 0.85
+  },
+  "go": {
+    "file": "go.mp3",
+    "gain": 0.95
+  },
+  "boing": {
+    "file": "boing.mp3",
+    "gain": 0.9
+  },
+  "chime-sound": {
+    "file": "chime-sound.mp3",
+    "gain": 0.85
+  },
+  "chime-story": {
+    "file": "chime-story.mp3",
+    "gain": 0.85
+  },
+  "chime-talk": {
+    "file": "chime-talk.mp3",
+    "gain": 0.85
+  },
+  "chime-sentence": {
+    "file": "chime-sentence.mp3",
+    "gain": 0.85
+  },
+  "chime-challenge": {
+    "file": "chime-challenge.mp3",
+    "gain": 0.9
+  }
+}
