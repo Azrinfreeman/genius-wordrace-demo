@@ -1,7 +1,7 @@
 {
   "title": "Genius Word Race",
   "tagline": "English board-race game for Years 1-3: spin, move your car, and answer 134 Easy-English questions with recorded British-English voice prompts.",
-  "category": "edtech",
+  "category": "games",
   "stack": ["Vanilla JavaScript", "Vite", "GSAP", "Capacitor 6", "Web Audio", "Edge TTS voice clips", "IndexedDB"],
   "problem": "Young Malaysian learners needed a joyful, teacher-friendly English practice format for smartboards and tablets — speaking-first questions at an easy reading level, with no accounts or personal data.",
   "solution": "Built a 1-4 player pass-and-play board race over a 30-tile track: spin a colour wheel, move your own car tile-by-tile (drag, tap, or teacher auto-hop), then answer Year 1-3 questions across choice, word-building, sequencing and sorting mechanics with hints, retries and streak bonuses — bundled British-English voice audio throughout, all progress kept on-device.",
